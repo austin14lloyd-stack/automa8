@@ -1,0 +1,1 @@
+AutoMa8 final package with Testimonials + Tools section. Upload to GitHub and connect to Netlify. Build command: npm run build. Publish: build/
